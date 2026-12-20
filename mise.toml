@@ -1,5 +1,5 @@
 [tools]
-"aqua:astral-sh/uv" = "0.13.1"
+"aqua:astral-sh/uv" = "0.14.0"
 "aqua:jdx/jactionlint" = "2.6.0"
 "aqua:koalaman/shellcheck" = "0.11.0"
 "aqua:suzuki-shunsuke/ghalint" = "1.5.6"
